@@ -1,0 +1,19 @@
+:root {
+    --op-green: #15b588;
+    --op-navy: #00263e;
+    --op-white: #ffffff;
+    --op-porcelain: #eef0f3;
+    --op-line: #d8dce4;
+    --op-muted: #586179;
+    --op-green-dark: #11826d;
+    --op-green-tint: #e0f4ee;
+    --op-amber: #855f10;
+    --op-red: #b3362b;
+
+    --op-font-display: 'Red Hat Display', system-ui, sans-serif;
+    --op-font-text: 'Red Hat Text', system-ui, sans-serif;
+    --op-font-mono: 'Source Code Pro', ui-monospace, monospace;
+
+    --op-radius-control: 8px;
+    --op-radius-panel: 14px;
+}
