@@ -25,7 +25,8 @@ body += section('Icons', [figure('icons/app-icon.svg', width=160)]
                 + [figure(f'icons/favicon-{s}.png', width=s) for s in (16, 32, 48)]
                 + [figure('icons/apple-touch-icon.png', width=90), figure('icons/maskable-512.png', width=160)])
 body += section('Social', [figure('social/og-image.png', width=480), figure('social/github-social-preview.png', width=480),
-                           figure('social/avatar-512.png', width=160)])
+                           figure('social/avatar-512.png', width=160),
+                           figure('social/linkedin-logo-400.png', width=160), figure('social/linkedin-cover.png', width=960)])
 body += section('Colour', [f'<figure><div style="background:{h};width:150px;height:90px"></div>'
                            f'<figcaption><b>{n}</b> {h}<br>{d}</figcaption></figure>'
                            for n, (h, d) in COLOURS.items()])

@@ -18,7 +18,7 @@ The Android app has a variant with tapered arms. This kit replaces it with the r
 | `icons/` | App icon, favicons, Apple touch icon, maskable icon, web manifest, `head-snippet.html` |
 | `platforms/android/` | Adaptive icon foreground as a vector drawable, and `colors.xml` |
 | `platforms/chrome-extension/` | `icon-16.png`, `icon-48.png`, `icon-128.png` |
-| `social/` | Avatar, link preview (1200x630), GitHub social preview (1280x640) |
+| `social/` | Avatar, link preview (1200x630), GitHub social preview (1280x640), LinkedIn company page logo (400x400) and cover (4200x700) |
 | `tokens/` | `colors.css` and `tokens.json` (colours, fonts, corners), `fonts.css` (`@font-face`) |
 | `fonts/` | Red Hat Display and Text, Source Code Pro (SIL Open Font License) |
 | `tools/generate.py` | Regenerates the logos, icons, images and tokens |

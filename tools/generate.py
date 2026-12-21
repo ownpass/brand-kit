@@ -290,6 +290,24 @@ def social():
                 + text(TAGLINE, 'text', 44, w / 2, top + 310, '#E0F4EE', 'middle')[0])
         write(f'social/{name}.svg', svg(w, h, body, f'{NAME}: {TAGLINE}'))
         png(f'social/{name}.svg', f'social/{name}.png', w, h)
+    linkedin()
+
+
+def linkedin():
+    """Company page logo and cover. The page logo covers the lower left of the cover, so the text sits right."""
+    write('social/linkedin-logo.svg', svg(400, 400, tile(0, 0, 400, radius=0, scale=0.67)))
+    png('social/linkedin-logo.svg', 'social/linkedin-logo-400.png', 400, 400)
+
+    # The tagline and a masked password field.
+    w, h = 4200, 700
+    body = rect(0, 0, w, h, NAVY)
+    for line, y in (('Your passwords,', 315), ('on your own server', 520)):
+        body += text(line, 'display', 170, 1250, y, WHITE)[0]
+    body += rect(2980, 270, 960, 160, WHITE, 32)
+    body += ''.join(f'<circle cx="{3080 + i * 68}" cy="350" r="22" fill="{NAVY}"/>' for i in range(10))
+    body += rect(3750, 300, 8, 100, GREEN)
+    write('social/linkedin-cover.svg', svg(w, h, body, f'{NAME}: {TAGLINE}'))
+    png('social/linkedin-cover.svg', 'social/linkedin-cover.png', w, h)
 
 
 # Tokens
